@@ -1,0 +1,253 @@
+84 activities found:
+  Activity #0:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.chrome/com.google.android.apps.chrome.Main
+  Activity #1:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.settings/.Settings
+  Activity #2:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.android.vending/.AssetBrowserActivity
+  Activity #3:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.apps.docs/.app.NewMainProxyActivity
+  Activity #4:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.apps.maps/com.google.android.maps.MapsActivity
+  Activity #5:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.apps.messaging/.ui.ConversationListActivity
+  Activity #6:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.apps.photos/.home.HomeActivity
+  Activity #7:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.apps.tachyon/.MainActivity
+  Activity #8:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.apps.youtube.music/.activities.MusicActivity
+  Activity #9:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.calculator/com.android.calculator2.Calculator
+  Activity #10:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.calendar/com.android.calendar.AllInOneActivity
+  Activity #11:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.contacts/com.android.contacts.activities.PeopleActivity
+  Activity #12:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.deskclock/com.android.deskclock.DeskClock
+  Activity #13:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.dialer/.extensions.GoogleDialtactsActivity
+  Activity #14:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.gm/.ConversationListActivityGmail
+  Activity #15:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.videos/.GoogleTvEntryPoint
+  Activity #16:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.google.android.youtube/.app.honeycomb.Shell$HomeActivity
+  Activity #17:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.motorola.camera3/com.motorola.camera.Camera
+  Activity #18:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.motorola.securityhub/.ui.view.MainActivity
+  Activity #19:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.crunchyroll.crunchyroid/com.ellation.crunchyroll.presentation.startup.StartupActivity
+  Activity #20:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.grofers.customerapp/.CHRISTMAS
+  Activity #21:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.jio.myjio/.dashboard.activities.SplashActivity
+  Activity #22:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.microsoft.office.outlook/.MainActivity
+  Activity #23:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.pinterest/.activity.PinterestActivity
+  Activity #24:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.spotify.music/.MainActivity
+  Activity #25:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.ubercab/.presidio.app.core.root.RootActivity
+  Activity #26:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+    com.uniqlo.in.catalogue/com.uniqlo.ja.catalogue.view.mobile.home.DummyLauncherActivity
+  Activity #27:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.android.stk/.StkLauncherListActivity
+  Activity #28:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.google.android.apps.googleassistant/.AssistantActivity
+  Activity #29:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.google.android.apps.nbu.files/.home.HomeActivity
+  Activity #30:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.google.android.googlequicksearchbox/.SearchActivity
+  Activity #31:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.indus.appstore/.NewIconLauncherActivityAlias
+  Activity #32:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.inmobi.weather/com.handmark.expressweather.ui.activities.MainActivity
+  Activity #33:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.motorola.audiorecorder/.ui.main.MainActivity
+  Activity #34:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.motorola.ccc.notification/com.motorola.engageapp.ui.HelloYouActivity
+  Activity #35:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.motorola.dolby.dolbyui/.ui.LauncherActivity
+  Activity #36:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.motorola.gamemode/.ui.launcher.main.GameCenterActivity
+  Activity #37:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.motorola.genie/.main.start.LaunchActivity
+  Activity #38:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.motorola.help/com.motorola.feedback.HomeScreenActivityLauncher
+  Activity #39:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.motorola.livewallpaper3/.ui.menu.WallpaperMenuTrampolineActivity
+  Activity #40:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.motorola.mobiledesktop/.desktop.MainActivity
+  Activity #41:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.motorola.moto/com.motorola.assist.LauncherActivity
+  Activity #42:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.motorola.om/.presentation.LauncherActivity
+  Activity #43:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.motorola.spaces/.presentation.LauncherActivity
+  Activity #44:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.adobe.scan.android/.SplashActivity
+  Activity #45:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.amazon.avod.thirdpartyclient/.LauncherActivity
+  Activity #46:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.application.zomato/.default
+  Activity #47:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.ariseos.app/.MainActivity
+  Activity #48:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.azure.authenticator/.ui.LaunchActivity
+  Activity #49:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.csam.icici.bank.imobile/com.icici.v3.activation.presentation.welcome.activity.WelcomeActivity
+  Activity #50:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.discord/.main.MainDefault
+  Activity #51:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.document.pdf.scanner.free.all/com.document.pdf.scanner.ui.ReaderSplashActivity
+  Activity #52:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.dreamplug.androidapp/.CredFlutterActivity
+  Activity #53:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.fitbit.FitbitMobile/com.fitbit.HealthBrandedAlias
+  Activity #54:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.google.android.apps.adm/.activities.MainActivity
+  Activity #55:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.google.android.apps.bard/.shellapp.BardEntryPointActivity
+  Activity #56:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.google.android.apps.chromecast.app/.DiscoveryActivity
+  Activity #57:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.google.android.apps.labs.whisk/.MainActivity
+  Activity #58:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.google.android.apps.nbu.paisa.user/com.google.nbu.paisa.flutter.gpay.app.LauncherActivity
+  Activity #59:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.google.android.apps.subscriptions.red/.LauncherActivity
+  Activity #60:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.google.android.keep/.activities.BrowseActivity
+  Activity #61:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.hevy/.MainActivity
+  Activity #62:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.instagram.android/.activity.MainTabActivity
+  Activity #63:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.linkedin.android/.authenticator.LaunchActivityDefault
+  Activity #64:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.meesho.supply/.default
+  Activity #65:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.myairtelapp/.home.views.activities.SplashScreenActivityAlias
+  Activity #66:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.myntra.android/.activities.react.ReactActivity.EORS_PRIMARY
+  Activity #67:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.netflix.mediaclient/.ui.launch.UIWebViewActivity
+  Activity #68:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.nextbillion.groww/.genesys.loginsignup.activities.LoginActivity
+  Activity #69:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.niksoftware.snapseed/com.google.android.apps.snapseed.WelcomeScreenActivity
+  Activity #70:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.nothing.smartcenter/.host.MainActivity
+  Activity #71:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.openai.chatgpt/.MainActivity
+  Activity #72:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.phonepe.app/.launch.core.main.ui.MainActivity
+  Activity #73:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.substack.app/.ui.AppActivity
+  Activity #74:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.thesouledstore/.MainActivityDefaultClone
+  Activity #75:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.whatsapp/.Main
+  Activity #76:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    com.whereismytrain.android/com.whereismytrain.view.activities.MainPagerActivity
+  Activity #77:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    in.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity
+  Activity #78:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    in.amazon.mShop.android.shopping/com.amazon.mShop.amazonpay.AmazonPayHomeActivityAlias
+  Activity #79:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    in.swiggy.android/.HomeIcon
+  Activity #80:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    indwin.c3.shareapp/.DefaultIconAlias
+  Activity #81:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    org.cris.aikyam/com.example.aikyam.MainActivity
+  Activity #82:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    org.telegram.messenger/.DefaultIcon
+  Activity #83:
+    priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+    pdf.pdfreader.viewer.editor.free/.ReaderLauncherBridgeActivity

@@ -1,0 +1,3 @@
+List of devices attached
+ZA222LPNW8             device usb:1-2 product:malmo_g model:moto_g85_5G device:malmo transport_id:4
+

@@ -1,0 +1,8 @@
+total 5135
+drwxrws--- 2 u0_a369 media_rw    3452 2026-10-22 17:27 .ready_for
+-rwxrwx--- 1 u0_a369 media_rw 2316948 2026-12-03 00:09 45078bd6-2.png
+-rwxrwx--- 1 u0_a369 media_rw 2316948 2026-12-03 00:09 4e901d62-a.png
+-rwxrwx--- 1 u0_a369 media_rw  481290 2026-10-23 11:51 bojack.mp3
+-rwxrwx--- 1 u0_a369 media_rw    3131 2026-10-27 21:01 images.jpeg
+-rwxrwx--- 1 u0_a369 media_rw   64828 2026-10-23 08:09 wp14819018-bojack-horseman-wallpapers.webp
+-rwxrwx--- 1 u0_a369 media_rw   64828 2026-10-23 08:09 wp14819018.webp

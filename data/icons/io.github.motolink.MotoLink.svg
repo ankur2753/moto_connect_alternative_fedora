@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect x="0" y="0" width="128" height="128" rx="24" ry="24" fill="#2e3440"/>
+  <!-- phone outline (left) -->
+  <rect x="18" y="24" width="28" height="60" rx="6" ry="6" fill="none" stroke="#eeeeee" stroke-width="5"/>
+  <line x1="27" y1="74" x2="37" y2="74" stroke="#eeeeee" stroke-width="4" stroke-linecap="round"/>
+  <!-- laptop/monitor outline (right) -->
+  <rect x="62" y="36" width="48" height="32" rx="4" ry="4" fill="none" stroke="#eeeeee" stroke-width="5"/>
+  <path d="M52 78 H120 L114 86 H58 Z" fill="none" stroke="#eeeeee" stroke-width="5" stroke-linejoin="round"/>
+  <!-- accent link between the two -->
+  <line x1="46" y1="54" x2="62" y2="52" stroke="#3584e4" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="46" cy="54" r="4" fill="#3584e4"/>
+  <circle cx="62" cy="52" r="4" fill="#3584e4"/>
+</svg>

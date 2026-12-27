@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- phone outline -->
+  <path fill="#222222" fill-rule="evenodd" d="M1 2h5v12H1z M2 3v10h3V3z"/>
+  <!-- monitor outline -->
+  <path fill="#222222" fill-rule="evenodd" d="M8 3h7v6H8z M9 4v4h5V4z"/>
+  <!-- stand -->
+  <rect x="10" y="9" width="2" height="2" fill="#222222"/>
+  <rect x="8" y="11" width="6" height="1" fill="#222222"/>
+  <!-- link -->
+  <rect x="6" y="7" width="2" height="1" fill="#222222"/>
+</svg>

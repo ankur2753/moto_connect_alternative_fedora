@@ -1,0 +1,42 @@
+Current Battery Service state:
+  AC powered: false
+  USB powered: true
+  Wireless powered: false
+  Dock powered: false
+  Max charging current: 500000
+ Time when the latest updated value of the Max charging current was sent via battery changed broadcast: +3d12h45m37s283ms
+  Max charging voltage: 5000000
+  Charge counter: 5109000
+  status: 2
+  health: 2
+  present: true
+  level: 100
+  scale: 100
+  voltage: 4512
+ Time when the latest updated value of the voltage was sent via battery changed broadcast: +3d13h6m47s765ms
+ The last voltage value sent via the battery changed broadcast: 4507
+  temperature: 266
+  technology: Li-ion
+  Charging state: 0
+  Charging policy: 0
+  Capacity level: -1
+  vbus state: false
+  lpd state: false
+  cid state: 0
+  charge watt: 2
+  AdaptiveCharging: config package:com.motorola.actions, mUpperLimit:-1, mLowerLimit:-1, mChargingDisabled:false, mLastLimitsUpdateTime:305137808 (1528949 ms ago), mLastChargingStatusChangedTime:NOT SET, Health service:com.motorola.server.health.MotoHealthServiceWrapperAidl@b2b420
+  charge watt design: 0
+  charge type: -1
+  cycle count: 19
+  charge counter property: 5109000
+  current now property: 344848
+  current average property: 344848
+  capacity property: 100
+  energy counter property: 100
+  status property: 2
+  charging policy property: 1
+  manufacturing date property: 0
+  first usage date property: 0
+  state of health property: 100
+  Full capacity: 5109000
+  Full design capacity: 5109000

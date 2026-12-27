@@ -1,0 +1,129 @@
+===== scrcpy --list-cameras =====
+/home/ankurkumar/.local/share/motolink/scrcpy/scrcpy-server: 1 file pushed, 0 skipped. 193.6 MB/s (734678 bytes in 0.004s)
+[server] INFO: Device: [motorola] motorola moto g85 5G (Android 16)
+[server] List of cameras:
+    --camera-id=0    (back, 4096x3072, fps={14, 15, 17, 20, 24, 30}, zoom-range=[1, 10])
+    --camera-id=1    (front, 3280x2460, fps={10, 15, 17, 20, 24, 30}, zoom-range=[1, 10])
+scrcpy 5.2 <https://github.com/Genymobile/scrcpy>
+INFO: ADB device found:
+INFO:     -->   (usb)  ZA222LPNW8                      device  moto_g85_5G
+[exit 0]
+
+===== scrcpy --list-camera-sizes =====
+/home/ankurkumar/.local/share/motolink/scrcpy/scrcpy-server: 1 file pushed, 0 skipped. 193.1 MB/s (734678 bytes in 0.004s)
+[server] INFO: Device: [motorola] motorola moto g85 5G (Android 16)
+[server] List of cameras:
+    --camera-id=0    (back, 4096x3072, fps={14, 15, 17, 20, 24, 30}, zoom-range=[1, 10])
+        - 4096x2304
+        - 4096x1842
+        - 3840x2160
+        - 3280x2460
+        - 3280x1844
+        - 3280x1476
+        - 3264x2448
+        - 3264x1836
+        - 3264x1468
+        - 3072x3072
+        - 2460x2460
+        - 2448x2448
+        - 1920x1080
+        - 1920x864
+        - 1600x720
+        - 1558x720
+        - 1516x720
+        - 1440x1080
+        - 1280x960
+        - 1280x720
+        - 1280x576
+        - 1080x1080
+        - 1024x768
+        - 720x720
+        - 960x720
+        - 960x540
+        - 960x432
+        - 720x480
+        - 640x480
+        - 640x360
+        - 352x288
+        - 320x240
+        - 256x192
+        - 240x320
+        - 176x144
+      High speed capture (--camera-high-speed):
+        - 1280x720 (fps={120})
+    --camera-id=1    (front, 3280x2460, fps={10, 15, 17, 20, 24, 30}, zoom-range=[1, 10])
+        - 3280x2460
+        - 3280x1844
+        - 3280x1476
+        - 3264x2448
+        - 3264x1836
+        - 3264x1468
+        - 2460x2460
+        - 2448x2448
+        - 1920x1080
+        - 1920x864
+        - 1600x720
+        - 1558x720
+        - 1516x720
+        - 1440x1080
+        - 1280x960
+        - 1280x720
+        - 1280x576
+        - 1080x1080
+        - 1024x768
+        - 720x720
+        - 960x720
+        - 960x540
+        - 960x432
+        - 720x480
+        - 640x480
+        - 640x360
+        - 352x288
+        - 320x240
+        - 256x192
+        - 240x320
+        - 176x144
+scrcpy 5.2 <https://github.com/Genymobile/scrcpy>
+INFO: ADB device found:
+INFO:     -->   (usb)  ZA222LPNW8                      device  moto_g85_5G
+[exit 0]
+
+===== scrcpy --list-encoders =====
+/home/ankurkumar/.local/share/motolink/scrcpy/scrcpy-server: 1 file pushed, 0 skipped. 272.6 MB/s (734678 bytes in 0.003s)
+[server] INFO: Device: [motorola] motorola moto g85 5G (Android 16)
+[server] List of video encoders:
+    --video-codec=h264 --video-encoder=c2.qti.avc.encoder             (hw) [vendor]
+    --video-codec=h264 --video-encoder=OMX.qcom.video.encoder.avc     (hw) [vendor] (alias for c2.qti.avc.encoder)
+    --video-codec=h264 --video-encoder=c2.android.avc.encoder         (sw)
+    --video-codec=h264 --video-encoder=OMX.google.h264.encoder        (sw) (alias for c2.android.avc.encoder)
+    --video-codec=h265 --video-encoder=c2.qti.hevc.encoder            (hw) [vendor]
+    --video-codec=h265 --video-encoder=OMX.qcom.video.encoder.hevc    (hw) [vendor] (alias for c2.qti.hevc.encoder)
+    --video-codec=h265 --video-encoder=c2.qti.hevc.encoder.cq         (hw) [vendor]
+    --video-codec=h265 --video-encoder=OMX.qcom.video.encoder.hevc.cq (hw) [vendor] (alias for c2.qti.hevc.encoder.cq)
+    --video-codec=h265 --video-encoder=c2.android.hevc.encoder        (sw)
+    --video-codec=av1 --video-encoder=c2.android.av1.encoder          (sw)
+    --video-codec=vp8 --video-encoder=c2.android.vp8.encoder          (sw)
+    --video-codec=vp8 --video-encoder=OMX.google.vp8.encoder          (sw) (alias for c2.android.vp8.encoder)
+    --video-codec=vp9 --video-encoder=c2.android.vp9.encoder          (sw)
+    --video-codec=vp9 --video-encoder=OMX.google.vp9.encoder          (sw) (alias for c2.android.vp9.encoder)
+[server] List of audio encoders:
+    --audio-codec=opus --audio-encoder=c2.android.opus.encoder        (sw)
+    --audio-codec=aac --audio-encoder=c2.android.aac.encoder          (sw)
+    --audio-codec=aac --audio-encoder=OMX.google.aac.encoder          (sw) (alias for c2.android.aac.encoder)
+    --audio-codec=flac --audio-encoder=c2.android.flac.encoder        (sw)
+    --audio-codec=flac --audio-encoder=OMX.google.flac.encoder        (sw) (alias for c2.android.flac.encoder)
+scrcpy 5.2 <https://github.com/Genymobile/scrcpy>
+INFO: ADB device found:
+INFO:     -->   (usb)  ZA222LPNW8                      device  moto_g85_5G
+[exit 0]
+
+===== scrcpy --list-displays =====
+/home/ankurkumar/.local/share/motolink/scrcpy/scrcpy-server: 1 file pushed, 0 skipped. 195.9 MB/s (734678 bytes in 0.004s)
+[server] INFO: Device: [motorola] motorola moto g85 5G (Android 16)
+[server] List of displays:
+    --display-id=0    (1080x2400 400dpi, internal, "Built-in Screen")
+scrcpy 5.2 <https://github.com/Genymobile/scrcpy>
+INFO: ADB device found:
+INFO:     -->   (usb)  ZA222LPNW8                      device  moto_g85_5G
+[exit 0]
+

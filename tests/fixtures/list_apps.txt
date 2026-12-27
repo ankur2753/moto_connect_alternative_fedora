@@ -1,0 +1,80 @@
+[server] INFO: Device: [motorola] motorola moto g85 5G (Android 16)
+[server] INFO: Processing Android apps... (this may take some time)
+[server] List of apps:
+ * Assistant                      com.google.android.apps.googleassistant
+ * Calculator                     com.google.android.calculator
+ * Calendar                       com.google.android.calendar
+ * Camera                         com.motorola.camera3
+ * Chrome                         com.android.chrome
+ * Clock                          com.google.android.deskclock
+ * Contacts                       com.google.android.contacts
+ * Device Policy                  com.google.android.apps.work.clouddpc
+ * Dolby Atmos                    com.motorola.dolby.dolbyui
+ * Drive                          com.google.android.apps.docs
+ * Files by Google                com.google.android.apps.nbu.files
+ * Gmail                          com.google.android.gm
+ * Google                         com.google.android.googlequicksearchbox
+ * Google Play Store              com.android.vending
+ * Interactive wallpapers         com.motorola.livewallpaper3
+ * Maps                           com.google.android.apps.maps
+ * Messages                       com.google.android.apps.messaging
+ * Moto                           com.motorola.moto
+ * Moto Actions & Gestures        com.motorola.actions
+ * Moto Secure                    com.motorola.securityhub
+ * Moto Unplugged                 com.motorola.om
+ * Moto Widget                    com.motorola.timeweatherwidget
+ * Personal Safety                com.google.android.apps.safetyhub
+ * Phone                          com.google.android.dialer
+ * Photos                         com.google.android.apps.photos
+ * SIM Toolkit                    com.android.stk
+ * Settings                       com.android.settings
+ * Smart Connect                  com.motorola.mobiledesktop
+ * Switch Access                  com.google.android.accessibility.switchaccess
+ * System tracing                 com.android.traceur
+ * YouTube                        com.google.android.youtube
+ * YouTube Music                  com.google.android.apps.youtube.music
+ - Adobe Scan                     com.adobe.scan.android
+ - Airtel                         com.myairtelapp
+ - Amazon                         in.amazon.mShop.android.shopping
+ - AriseOS                        com.ariseos.app
+ - Authenticator                  com.azure.authenticator
+ - Blinkit                        com.grofers.customerapp
+ - CRED                           com.dreamplug.androidapp
+ - ChatGPT                        com.openai.chatgpt
+ - Crunchyroll                    com.crunchyroll.crunchyroid
+ - Discord                        com.discord
+ - Find Hub                       com.google.android.apps.adm
+ - Flow                           com.google.android.apps.labs.whisk
+ - GPay                           com.google.android.apps.nbu.paisa.user
+ - Gemini                         com.google.android.apps.bard
+ - Google One                     com.google.android.apps.subscriptions.red
+ - Groww                          com.nextbillion.groww
+ - Health                         com.fitbit.FitbitMobile
+ - Hevy                           com.hevy
+ - Home                           com.google.android.apps.chromecast.app
+ - Instagram                      com.instagram.android
+ - Keep Notes                     com.google.android.keep
+ - LinkedIn                       com.linkedin.android
+ - Meesho                         com.meesho.supply
+ - MyJio                          com.jio.myjio
+ - Myntra                         com.myntra.android
+ - Netflix                        com.netflix.mediaclient
+ - Nothing X                      com.nothing.smartcenter
+ - Outlook                        com.microsoft.office.outlook
+ - PhonePe                        com.phonepe.app
+ - Pinterest                      com.pinterest
+ - Prime Video                    com.amazon.avod.thirdpartyclient
+ - RailOne                        org.cris.aikyam
+ - Snapseed                       com.niksoftware.snapseed
+ - Spotify                        com.spotify.music
+ - Substack                       com.substack.app
+ - Swiggy                         in.swiggy.android
+ - Telegram                       org.telegram.messenger
+ - The Souled Store               com.thesouledstore
+ - UNIQLO                         com.uniqlo.in.catalogue
+ - Uber                           com.ubercab
+ - WhatsApp                       com.whatsapp
+ - Where is My Train              com.whereismytrain.android
+ - Zomato                         com.application.zomato
+ - i﻿Mobile                       com.csam.icici.bank.imobile
+ - slice                          indwin.c3.shareapp
